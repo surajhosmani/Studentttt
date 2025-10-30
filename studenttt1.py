@@ -1,0 +1,8 @@
+name=input("Enter a student name")
+age=input("enter a student age")
+usn=input("enter a student usn")
+address=input("Enter a student address")
+print("students name:",name)
+print("students age:",age)
+print("students usn:",usn)
+print("students address:",address)
